@@ -1,15 +1,15 @@
 ﻿资源名称,分类,模态,获取方式,简介与使用提示,主链接,附加链接,标签
-FakeTrace（图像检测与篡改定位工具包）,许强组与团队,图像/视频,代码开源,许强老师个人 GitHub 下的开源工具包，统一集成 CAT-Net、TruFor、MARC 等多个检测与定位模型，提供命令行（app.py）和网页界面（web_app.py）两种入口。具体模型权重路径见其仓库 configs/default.json。,https://github.com/qiangxu-sjtu/FakeTrace,,许强组开源 / 自带网页界面
-许强老师个人主页（含本科生培养说明）,许强组与团队,通用,免申请直下,信息更新最快的主页：研究方向、代表论文列表（含代码链接标注）、新闻动态，以及专门的「本科生提前培养计划」说明。,https://qiangxu-sjtu.github.io/,,官方入口
-许强老师学院官方主页（计算机学院）,许强组与团队,通用,免申请直下,上海交大计算机学院官网教师介绍页，适合核实职称、邮箱与单位信息。,https://cs.sjtu.edu.cn/jiaoshiml/xuqiang.html,,官方入口
-人工智能与认知安全研究所,许强组与团队,通用,免申请直下,许强老师所在的交大研究所主页，了解课题组整体布局与成员构成。,https://cs.sjtu.edu.cn/yjjg/806.html,,官方入口
-许强老师 DBLP 论文记录（Qiang Xu 0007）,许强组与团队,通用,免申请直下,注意 DBLP 中有 7 位同名 Qiang Xu，本链接为 43/1230-7（交大许强），查论文最全最准。,https://dblp.org/pid/43/1230-7,,官方入口
-综述：AI-Generated Content Forensics（CSUR 2025）,许强组与团队,图像/视频,出版商页面,许强老师一作的领域全景综述（ACM Computing Surveys）。提出 External / Internal 检测分类框架与泛化、鲁棒、可解释、缺通用基准四大挑战。校内网/交大 VPN 走图书馆 ACM 库可免费下全文（浏览器打开，ACM 拦截脚本访问）。,https://dl.acm.org/doi/10.1145/3760526,,导师一作综述 / 校内免费全文
-PrePurify（PR 2026，训练数据净化提升泛化）,许强组与团队,图像/视频,出版商页面,侯世杰等（许强团队）工作，Pattern Recognition 2026：不靠堆复杂模型，而是净化预训练先验与训练样本分布来提升换脸检测泛化性。截至 2026-12-31 检索暂未发现官方公开代码仓。,https://doi.org/10.1016/j.patcog.2026.113271,,数据净化 / 未检索到公开代码
-Normalization-consistent data curation（Neurocomputing）,许强组与团队,图像/视频,出版商页面,数据归一化一致性视角的数据筛选与清洗方法，用于提升 Deepfake 检测跨数据集泛化。截至 2026-12-31 检索暂未发现官方公开代码仓。,https://doi.org/10.1016/j.neucom.2025.131838,,数据净化 / 未检索到公开代码
-RED（最新预印本，跨生成器检测泛化）,许强组与团队,图像/视频,免申请直下,arXiv:2609.36822，页面可直接阅读免费 HTML 全文，了解团队当前在生成图像跨模型泛化上的最新思路。暂未检索到配套公开代码仓。,https://arxiv.org/abs/2609.36822,,最新预印本 / 免费全文
-ExDA（ACM MM 2025，通用检测与即插即用归因）,许强组与团队,图像,出版商页面,牟文鹏、李铮、许强等（ACM MM 2025）：在统一框架下同时完成通用 AI 生成图像检测与即插即用的生成模型归因（识别由哪类生成模型产出），与本调研中「区分不同伪造转换模型失效原因」的思路直接相关。,https://doi.org/10.1145/3746027.3755434,,模型归因 / ACM MM 2025
-综述：多媒体双重压缩检测（Neurocomputing 2025）,许强组与团队,视频/音频,出版商页面,孙锬锋、韩笑、许强等（Neurocomputing 2025）：系统综述数字多媒体双重压缩检测原理与特征，解释网络转码痕迹如何干扰真伪取证，适合延伸阅读压缩与信道鲁棒性方向。,https://doi.org/10.1016/j.neucom.2025.130983,,压缩与转码取证 / 鲁棒性
+FakeTrace（图像检测与篡改定位工具包）,团队主页与成果,图像/视频,代码开源,Qiang Xu 团队开源的伪造检测工具包，统一集成 CAT-Net、TruFor、MARC 等多个检测与定位模型，提供命令行（app.py）和网页界面（web_app.py）两种入口。具体模型权重路径见其仓库 configs/default.json。,https://github.com/qiangxu-sjtu/FakeTrace,,团队开源 / 自带网页界面
+Qiang Xu 个人主页,团队主页与成果,通用,免申请直下,研究者学术个人主页，信息更新较快：包含研究方向、代表论文列表（含代码链接标注）、研究动态与招生培养说明。,https://qiangxu-sjtu.github.io/,,官方入口
+Qiang Xu 学院教师介绍页,团队主页与成果,通用,免申请直下,高校计算机学院官网教师介绍页面，适合核实职称、邮箱与所属单位信息。,https://cs.sjtu.edu.cn/jiaoshiml/xuqiang.html,,官方入口
+人工智能与认知安全研究所,团队主页与成果,通用,免申请直下,相关研究团队所属研究所的官方主页，可用于了解研究所整体方向布局与成员构成。,https://cs.sjtu.edu.cn/yjjg/806.html,,官方入口
+Qiang Xu 的 DBLP 论文记录,团队主页与成果,通用,免申请直下,注意 DBLP 中存在多位同名 Qiang Xu 研究者，本链接对应作者编号 43/1230-7（pid/43/1230-7），查询其论文列表准确完整。,https://dblp.org/pid/43/1230-7,,官方入口
+综述：AI-Generated Content Forensics（CSUR 2025）,团队主页与成果,图像/视频,出版商页面,"Qiang Xu 一作的 AIGC 取证全景综述（ACM Computing Surveys, 2025）。提出 External / Internal 检测分类框架，并归纳泛化、鲁棒、可解释与缺通用基准四大挑战。若所在机构图书馆订阅了 ACM Digital Library，通常可通过机构访问权限获取全文。",https://dl.acm.org/doi/10.1145/3760526,,全景综述 / ACM CSUR
+PrePurify（PR 2026，训练数据净化提升泛化）,团队主页与成果,图像/视频,出版商页面,"Hou S., Jiang X., Xu Q. 等（Pattern Recognition 2026）：不靠堆叠复杂模型结构，而是通过预训练知识引导的训练数据净化来提升换脸检测泛化性。截至 2026-12-31 检索暂未发现官方公开代码仓。",https://doi.org/10.1016/j.patcog.2026.113271,,数据净化 / 未检索到公开代码
+Normalization-consistent data curation（Neurocomputing）,团队主页与成果,图像/视频,出版商页面,数据归一化一致性视角的数据筛选与清洗方法，用于提升 Deepfake 检测跨数据集泛化。截至 2026-12-31 检索暂未发现官方公开代码仓。,https://doi.org/10.1016/j.neucom.2025.131838,,数据净化 / 未检索到公开代码
+RED（最新预印本，跨生成器检测泛化）,团队主页与成果,图像/视频,免申请直下,arXiv:2609.36822，页面可直接阅读免费 HTML 全文，了解团队当前在生成图像跨模型泛化上的最新思路。暂未检索到配套公开代码仓。,https://arxiv.org/abs/2609.36822,,最新预印本 / 免费全文
+ExDA（ACM MM 2025，通用检测与即插即用归因）,团队主页与成果,图像,出版商页面,"Mu W., Li Z., Xu Q. 等（ACM MM 2025）：在统一框架下同时完成通用 AI 生成图像检测与即插即用的生成模型归因（识别由哪类生成模型产出），适合用于分析不同生成模型上的检测差异与失效原因。",https://doi.org/10.1145/3746027.3755434,,模型归因 / ACM MM 2025
+综述：多媒体双重压缩检测（Neurocomputing 2025）,团队主页与成果,视频/音频,出版商页面,"Sun T., Han X., Xu Q. 等（Neurocomputing 2025）：系统综述数字多媒体双重压缩检测原理与特征，解释网络转码痕迹如何干扰真伪取证，适合延伸阅读压缩与信道鲁棒性方向。",https://doi.org/10.1016/j.neucom.2025.130983,,压缩与转码取证 / 鲁棒性
 SpeechAntiSpoofingBenchmarks 模型竞技场（Arena）,评测与排行榜,语音,公开评分免训练,当前语音防伪领域最大的公开横评体系之一：收录 74 个开源检测模型权重与 31 个测试集，公布每个模型的 EER、逐条打分文件（scores.txt）以及「训练集重叠 n/a*」标记（防止训练数据泄漏造成虚高排名）。,https://bitmanagerai-speech-lab.github.io/aasist4_release/,,排行榜 / 训练重叠标记
 Arena 官方代码与评测框架（AASIST4 / lab260ai）,评测与排行榜,语音,代码开源,模型竞技场的开源代码库（GitHub: lab260ai/AASIST4），配套提供 speech-spoof-bench 评测工具，规范了模型提交、复现和指标计算流程。,https://github.com/lab260ai/AASIST4,,官方代码 / 评测规范
 speech-spoof-bench Python 包（PyPI）,评测与排行榜,语音,代码开源,Arena 官方 pip 包，可用 pip install speech-spoof-bench 安装，用于本地跑分、计算 EER 及生成符合 Arena 规范的提交文件。,https://pypi.org/project/speech-spoof-bench/,,pip 安装

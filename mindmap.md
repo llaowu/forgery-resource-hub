@@ -1,8 +1,8 @@
 # 伪造检测资源全景地图（点击节点内蓝色文字直达网页）
 
-## 1. 许强老师组与团队（主业参考）
+## 1. 相关团队主页、工具与成果
 - [FakeTrace 开源工具包（自带 Web 界面）](https://github.com/qiangxu-sjtu/FakeTrace)
-- [许强个人主页（含本科生培养说明）](https://qiangxu-sjtu.github.io/)
+- [Qiang Xu 个人主页](https://qiangxu-sjtu.github.io/)
 - [计算机学院教师官方页](https://cs.sjtu.edu.cn/jiaoshiml/xuqiang.html)
 - 代表论文（代码开源状态已核实）
   - [CSUR 2025 综述（AI 生成内容取证全景，一作）](https://dl.acm.org/doi/10.1145/3760526)
@@ -42,7 +42,7 @@
 - [ESD 中英情感语音库（训练高情感 TTS 常用）](https://github.com/HLTSingapore/Emotional-Speech-Data)
 - [ASVspoof 官方赛事与数据申请](https://www.asvspoof.org/)
 
-## 5. 图像与视频伪造（对接导师组主业）
+## 5. 图像与视频伪造检测
 - [DeepfakeBench（30+ 检测器统一框架，入门首选）](https://github.com/SCLBD/DeepfakeBench)
 - [TruFor（检测+像素级篡改定位）](https://github.com/grip-unina/TruFor)
 - [CAT-Net（压缩域取证定位）](https://github.com/mjkwon2021/CAT-Net)
