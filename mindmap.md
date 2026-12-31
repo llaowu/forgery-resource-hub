@@ -19,7 +19,7 @@
 - [数据集版本清单 arena-manifest](https://huggingface.co/datasets/SpeechAntiSpoofingBenchmarks/arena-manifest)
 - 怎么用：下载某模型提交目录中的 scores.txt，不用显卡直接统计分组漏检率
 
-## 3. 本次实测热力图的 10 个模型（直达权重与代码）
+## 3. 横评涉及的 10 个代表模型（附权重与代码）
 - [AASIST（EER 13.60%）](https://huggingface.co/SpeechAntiSpoofingBenchmarks/AASIST)
 - [AASIST-L（EER 12.63%）](https://huggingface.co/SpeechAntiSpoofingBenchmarks/AASIST-L)
 - [RawNetLite（EER 61.18%）](https://huggingface.co/SpeechAntiSpoofingBenchmarks/RawNetLite)
