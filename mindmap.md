@@ -52,3 +52,9 @@
 ## 6. 提取情感与韵律特征的工具
 - [openSMILE（eGeMAPS 标准声学特征，CPU 可跑）](https://github.com/audeering/opensmile)
 - [Parselmouth（Python 调 Praat 画基频 F0 曲线）](https://github.com/YannickJadoul/Parselmouth)
+
+## 7. 全量声学韵律实测（17,500 条音频）
+- [网页实测结果与图表](https://llaowu.github.io/forgery-resource-hub/#prosody)
+- 用 Praat 逐条测量基频波动、音高跨度与谐噪比（纯 CPU）
+- [逐条声学特征表 CSV](https://github.com/llaowu/forgery-resource-hub/blob/main/prosody_features.csv)
+- [一键复现脚本 runprosody.py](https://github.com/llaowu/forgery-resource-hub/blob/main/runprosody.py)

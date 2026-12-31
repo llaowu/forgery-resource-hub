@@ -262,10 +262,68 @@
     </div>
   </div>
 
+
+  <!-- Section 2: 韵律与声学特征实测 -->
+  <div class="section" id="prosody">
+    <div class="section-title">
+      <h2>二、韵律与声学特征实测（全量 17,500 条音频）</h2>
+    </div>
+    <p class="section-sub">对 EmoFake 测试集全部 17,500 条原始音频用 Praat（Python 接口 Parselmouth，纯 CPU 即可运行）逐条提取音高波动、音高跨度与谐噪比等声学特征，并与 5 个公开模型的逐条评分对照。</p>
+
+    <div class="card">
+      <div class="heatmap-wrap js-prosody-zoom" data-img="prosody1.png" title="点击放大查看原图">
+        <img src="prosody1.png" alt="音高波动比值与单指标区分力按说话人对比" loading="lazy">
+      </div>
+      <div class="img-actions">
+        <span>图 1：音高改动高度依赖说话人——S7 在 0014 上把音高起伏放大 55%，在 0018 上却压窄 47%；跨人平均会掩盖方向相反的改动。</span>
+        <a href="prosody1.png" target="_blank" rel="noopener noreferrer">高清原图 ↗</a>
+      </div>
+    </div>
+
+    <div style="height:16px"></div>
+
+    <div class="card">
+      <div class="heatmap-wrap js-prosody-zoom" data-img="prosody2.png" title="点击放大查看原图">
+        <img src="prosody2.png" alt="按说话人分别校准误报率后的模型漏检率热力图" loading="lazy">
+      </div>
+      <div class="img-actions">
+        <span>图 2：按每个说话人各自校准 FPR=10% 后统计漏检率（实际 10.06%）——ProSDD 在 0014 上 7,000 条伪造漏检 0%，在 0018 上 S3 漏检 13.1%。</span>
+        <a href="prosody2.png" target="_blank" rel="noopener noreferrer">高清原图 ↗</a>
+      </div>
+    </div>
+
+    <div style="height:16px"></div>
+
+    <div class="card">
+      <div class="heatmap-wrap js-prosody-zoom" data-img="prosody3.png" title="点击放大查看原图">
+        <img src="prosody3.png" alt="各模型对五类真人情绪的误报率与 ProSDD 情绪误报对比" loading="lazy">
+      </div>
+      <div class="img-actions">
+        <span>图 3：显式韵律预训练未消除情绪误报偏见——ProSDD 对真人悲伤误报 4.86%，但对真人惊讶误报升至 28.00%，且在两名说话人身上一致偏高。</span>
+        <a href="prosody3.png" target="_blank" rel="noopener noreferrer">高清原图 ↗</a>
+      </div>
+
+      <div class="findings" style="margin-top:16px">
+        <div class="finding">
+          <h3>1. 单一音高指标的解释力随说话人大幅波动</h3>
+          <p>仅用「音高波动比值」区分真伪：在说话人 0018 上对 S6 的 AUC 达 0.93，但在说话人 0014 上仅 0.61；对 S3 在 0014 上 AUC 仅 0.53（接近随机）。早期「把音高削平就会导致漏检」的直觉未获支持。</p>
+        </div>
+        <div class="finding">
+          <h3>2. 总体漏检率掩盖说话人维度的极端盲区</h3>
+          <p>ProSDD 的漏检高度集中于说话人 0018 的 S3（其 S3→生气漏检达 26.57%）；Whisper-MFCC-MesoNet 在 S5 上对两名说话人的漏检分别为 22.5% 与 46.8%，却在 S3 上只漏 0.4%。多模型/多说话人联合评测十分必要。</p>
+        </div>
+        <div class="finding">
+          <h3>3. 复现材料直接可用（不二次分发音频）</h3>
+          <p>提供逐条提取的声学特征表 <code>prosody_features.csv</code>（17,500 行）、汇总表 <code>prosody_summary.csv</code> 与一键复现脚本 <code>runprosody.py</code>（自动从原始发布方下载音频和公开评分）。测试集仅 2 名说话人且均由悲伤转换，结论用于揭示偏置现象，不宜直接外推到特定性别群体。</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
   <!-- Section 2: 资源检索 -->
   <div class="section" id="explorer">
     <div class="section-title">
-      <h2>二、资源导航与检索</h2>
+      <h2>三、资源导航与检索</h2>
     </div>
     <p class="section-sub">支持中英文关键词搜索、按用途分类与获取门槛筛选。所有条目均可点击直达原始发布页面，不存放二次打包文件。</p>
 
@@ -293,9 +351,9 @@
   <!-- Section 3: 快速上手 -->
   <div class="section" id="quickstart">
     <div class="section-title">
-      <h2>三、三个最常见的上手场景（拿来即用）</h2>
+      <h2>四、三个最常见的上手场景（拿来即用）</h2>
     </div>
-    <p class="section-sub">写给刚进组、想先动手试试模型和数据的同学。</p>
+    <p class="section-sub">适合想快速上手验证模型与数据集效果的研究者。</p>
 
     <div class="scenes">
       <div class="card scene" style="grid-column: 1 / -1;">
@@ -420,6 +478,15 @@ const lb = document.getElementById('lightbox');
 document.getElementById('heatmapBox').addEventListener('click', () => lb.classList.add('open'));
 lb.addEventListener('click', () => lb.classList.remove('open'));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+// 2b. 韵律实测图片放大
+document.querySelectorAll('.js-prosody-zoom').forEach(box => {
+  box.addEventListener('click', () => {
+    const targetImg = lb.querySelector('img');
+    if (targetImg) targetImg.src = box.getAttribute('data-img');
+    lb.classList.add('open');
+  });
+});
 
 // 3. 思维导图本页预览切换
 document.getElementById('toggleMmBtn').addEventListener('click', function() {
